@@ -1,0 +1,3 @@
+Week|Task|Component|Deadline|CourseID|Completed|Grade
+Week 2|hello|Exam|2026-12-12||1|B
+Week 1|sdfgsdrhgsdth|Assignment|2025-12-12||0|

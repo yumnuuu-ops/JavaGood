@@ -1,0 +1,5 @@
+Username	Password	Email	Role	LastLogin	LastLogout
+admin1  abc123	admin1@university.edu.my	Admin	null	null
+admin2	abc456	admin2@university.edu.my	Admin	null	null
+officer1	def123	officer1@university.edu.my	AcademicOfficer null    null
+officer2	def456	officer2@university.edu.my	AcademicOfficer null	null

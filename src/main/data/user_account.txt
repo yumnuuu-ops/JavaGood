@@ -1,0 +1,7 @@
+Username	Password    FirstName   Lastname	Email	Role	LastLogin	LastLogout
+admin1  abc123  Richardo    Osmond  admin1@university.edu.my    Admin	null	null
+admin2  abc456  Ahmed   Yumnu   admin2@university.edu.my    Admin	null	null
+officer1	def123  John    Tan officer1@university.edu.my	AcademicOfficer null    null
+officer2	def456  Justin  Lee officer2@university.edu.my	AcademicOfficer null	null
+thive	apple	Thivedraan	Jambu	thivedraan@university.edu.my	Admin	null	null
+adam	banana	Adam	Tang	adam@university.edu.my	AcademicOfficer	null	null
